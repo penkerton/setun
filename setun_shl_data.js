@@ -11,7 +11,7 @@ window.shlAppData = {
     "teamUrl": "https://shlmos.ru/team/2641",
     "sourceHost": "mtgame.ru",
     "sourceSite": "shlmos.ru",
-    "updatedAt": "2026-11-30T05:31:46Z"
+    "updatedAt": "2026-11-30T17:58:26Z"
   },
   "overview": {
     "place": 1,
@@ -60,9 +60,9 @@ window.shlAppData = {
       "wins": 7,
       "draws": 0,
       "losses": 4,
-      "gf": 37,
-      "ga": 35,
-      "diff": 2,
+      "gf": 40,
+      "ga": 37,
+      "diff": 3,
       "points": 14,
       "isOwn": false
     },
@@ -125,9 +125,9 @@ window.shlAppData = {
       "wins": 5,
       "draws": 0,
       "losses": 6,
-      "gf": 41,
-      "ga": 33,
-      "diff": 8,
+      "gf": 43,
+      "ga": 36,
+      "diff": 7,
       "points": 10,
       "isOwn": false
     },
@@ -404,8 +404,8 @@ window.shlAppData = {
       "time": "13:45",
       "status": "closed",
       "tour": "SHL Рубин А/Рубин Б · 11 тур",
-      "homeScore": 4,
-      "awayScore": 1
+      "homeScore": 7,
+      "awayScore": 3
     },
     {
       "gameId": 171606,
@@ -1237,18 +1237,18 @@ window.shlAppData = {
       "goals": 10
     },
     {
+      "player": "Леоненков Артем Сергеевич",
+      "group": "Рубин А/Рубин Б",
+      "team": "Ракета",
+      "games": 7,
+      "goals": 9
+    },
+    {
       "player": "Чеботков Иван Михайлович",
       "group": "Рубин А/Рубин Б",
       "team": "Фламмен",
       "games": 6,
       "goals": 9
-    },
-    {
-      "player": "Леоненков Артем Сергеевич",
-      "group": "Рубин А/Рубин Б",
-      "team": "Ракета",
-      "games": 7,
-      "goals": 8
     },
     {
       "player": "Васькин Евгений Владимирович",
@@ -1461,6 +1461,13 @@ window.shlAppData = {
       "goals": 4
     },
     {
+      "player": "Адриан Домнита-Лазар",
+      "group": "Рубин А/Рубин Б",
+      "team": "Ракета",
+      "games": 6,
+      "goals": 4
+    },
+    {
       "player": "Белоконь Михаил Владимирович",
       "group": "Рубин А/Рубин Б",
       "team": "Магистраль",
@@ -1601,13 +1608,6 @@ window.shlAppData = {
       "goals": 3
     },
     {
-      "player": "Адриан Домнита-Лазар",
-      "group": "Рубин А/Рубин Б",
-      "team": "Ракета",
-      "games": 6,
-      "goals": 3
-    },
-    {
       "player": "Колесов Глеб Евгеньевич",
       "group": "Рубин А/Рубин Б",
       "team": "Прорыв",
@@ -1737,6 +1737,13 @@ window.shlAppData = {
       "player": "Кулешов Валерий Владимирович",
       "group": "Рубин А/Рубин Б",
       "team": "Одинцовские Русичи",
+      "games": 10,
+      "goals": 2
+    },
+    {
+      "player": "Лачугин Андрей Вячеславович",
+      "group": "Рубин А/Рубин Б",
+      "team": "КБ Динамо 2",
       "games": 10,
       "goals": 2
     },
@@ -1909,6 +1916,13 @@ window.shlAppData = {
       "goals": 2
     },
     {
+      "player": "Юдин Алексей Юрьевич",
+      "group": "Рубин А/Рубин Б",
+      "team": "КБ Динамо 2",
+      "games": 4,
+      "goals": 2
+    },
+    {
       "player": "Лахтин Геннадий",
       "group": "Рубин А/Рубин Б",
       "team": "Варяг",
@@ -1959,13 +1973,6 @@ window.shlAppData = {
     },
     {
       "player": "Гусев Алексей Владимирович",
-      "group": "Рубин А/Рубин Б",
-      "team": "КБ Динамо 2",
-      "games": 10,
-      "goals": 1
-    },
-    {
-      "player": "Лачугин Андрей Вячеславович",
       "group": "Рубин А/Рубин Б",
       "team": "КБ Динамо 2",
       "games": 10,
@@ -2196,13 +2203,6 @@ window.shlAppData = {
       "goals": 1
     },
     {
-      "player": "Юдин Алексей Юрьевич",
-      "group": "Рубин А/Рубин Б",
-      "team": "КБ Динамо 2",
-      "games": 4,
-      "goals": 1
-    },
-    {
       "player": "Антидзе Алексей Сергович",
       "group": "Рубин А/Рубин Б",
       "team": "Скорпион",
@@ -2228,6 +2228,13 @@ window.shlAppData = {
       "group": "Рубин А/Рубин Б",
       "team": "МКБ",
       "games": 3,
+      "goals": 1
+    },
+    {
+      "player": "Букин Михаил Анатольевич",
+      "group": "Рубин А/Рубин Б",
+      "team": "Ракета",
+      "games": 2,
       "goals": 1
     },
     {
@@ -3074,13 +3081,6 @@ window.shlAppData = {
       "player": "Бубеев Биликто Баирович",
       "group": "Рубин А/Рубин Б",
       "team": "МКБ",
-      "games": 2,
-      "goals": 0
-    },
-    {
-      "player": "Букин Михаил Анатольевич",
-      "group": "Рубин А/Рубин Б",
-      "team": "Ракета",
       "games": 2,
       "goals": 0
     },
