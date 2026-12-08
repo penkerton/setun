@@ -11,7 +11,7 @@ window.shlAppData = {
     "teamUrl": "https://shlmos.ru/team/2641",
     "sourceHost": "mtgame.ru",
     "sourceSite": "shlmos.ru",
-    "updatedAt": "2026-12-07T18:02:37Z"
+    "updatedAt": "2026-12-08T09:16:26Z"
   },
   "overview": {
     "place": 2,
