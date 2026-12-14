@@ -11,7 +11,7 @@ window.shlAppData = {
     "teamUrl": "https://shlmos.ru/team/2641",
     "sourceHost": "mtgame.ru",
     "sourceSite": "shlmos.ru",
-    "updatedAt": "2026-12-13T20:43:16Z"
+    "updatedAt": "2026-12-14T11:52:20Z"
   },
   "overview": {
     "place": 3,
@@ -107,6 +107,19 @@ window.shlAppData = {
     },
     {
       "place": 7,
+      "team": "Магистраль",
+      "games": 13,
+      "wins": 6,
+      "draws": 1,
+      "losses": 6,
+      "gf": 47,
+      "ga": 43,
+      "diff": 4,
+      "points": 13,
+      "isOwn": false
+    },
+    {
+      "place": 8,
       "team": "Хоккей Эдишн 1.0",
       "games": 13,
       "wins": 6,
@@ -119,7 +132,7 @@ window.shlAppData = {
       "isOwn": false
     },
     {
-      "place": 8,
+      "place": 9,
       "team": "КБ Динамо 2",
       "games": 12,
       "wins": 6,
@@ -132,28 +145,15 @@ window.shlAppData = {
       "isOwn": false
     },
     {
-      "place": 9,
-      "team": "Магистраль",
-      "games": 12,
-      "wins": 5,
-      "draws": 1,
-      "losses": 6,
-      "gf": 40,
-      "ga": 42,
-      "diff": -2,
-      "points": 11,
-      "isOwn": false
-    },
-    {
       "place": 10,
       "team": "Скорпион",
-      "games": 11,
+      "games": 12,
       "wins": 3,
       "draws": 2,
-      "losses": 6,
-      "gf": 32,
-      "ga": 47,
-      "diff": -15,
+      "losses": 7,
+      "gf": 33,
+      "ga": 54,
+      "diff": -21,
       "points": 8,
       "isOwn": false
     },
@@ -393,10 +393,10 @@ window.shlAppData = {
       "awayTeamId": 2701,
       "date": "2026-12-13",
       "time": "21:45",
-      "status": "in_progress",
+      "status": "closed",
       "tour": "SHL Рубин А/Рубин Б · 13 тур",
-      "homeScore": 6,
-      "awayScore": 0
+      "homeScore": 7,
+      "awayScore": 1
     },
     {
       "gameId": 172917,
@@ -1481,6 +1481,13 @@ window.shlAppData = {
       "goals": 6
     },
     {
+      "player": "Оселедько Леонид Дмитриевич",
+      "group": "Рубин А/Рубин Б",
+      "team": "Скорпион",
+      "games": 9,
+      "goals": 6
+    },
+    {
       "player": "Абдурахманов Камиль Рашидович",
       "group": "Рубин А/Рубин Б",
       "team": "КБ Динамо 2",
@@ -1561,13 +1568,6 @@ window.shlAppData = {
       "player": "Вагин Никита Андреевич",
       "group": "Рубин А/Рубин Б",
       "team": "Хоккей Эдишн 1.0",
-      "games": 9,
-      "goals": 5
-    },
-    {
-      "player": "Оселедько Леонид Дмитриевич",
-      "group": "Рубин А/Рубин Б",
-      "team": "Скорпион",
       "games": 9,
       "goals": 5
     },
@@ -1999,6 +1999,13 @@ window.shlAppData = {
       "goals": 2
     },
     {
+      "player": "Симоненко Александр Валерьевич",
+      "group": "Рубин А/Рубин Б",
+      "team": "Магистраль",
+      "games": 9,
+      "goals": 2
+    },
+    {
       "player": "Герасимов Сергей Сергеевич",
       "group": "Рубин А/Рубин Б",
       "team": "МКБ",
@@ -2254,13 +2261,6 @@ window.shlAppData = {
       "player": "Плохов Антон Павлович",
       "group": "Рубин А/Рубин Б",
       "team": "Ракета",
-      "games": 9,
-      "goals": 1
-    },
-    {
-      "player": "Симоненко Александр Валерьевич",
-      "group": "Рубин А/Рубин Б",
-      "team": "Магистраль",
       "games": 9,
       "goals": 1
     },
