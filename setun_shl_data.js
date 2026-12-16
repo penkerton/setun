@@ -11,7 +11,7 @@ window.shlAppData = {
     "teamUrl": "https://shlmos.ru/team/2641",
     "sourceHost": "mtgame.ru",
     "sourceSite": "shlmos.ru",
-    "updatedAt": "2026-12-15T09:16:34Z"
+    "updatedAt": "2026-12-16T05:28:06Z"
   },
   "overview": {
     "place": 3,
@@ -184,8 +184,30 @@ window.shlAppData = {
       "isOwn": false
     }
   ],
-  "matches": [],
-  "upcomingMatches": [],
+  "matches": [
+    {
+      "gameId": 173588,
+      "home": "Прорыв",
+      "away": "Сетунь",
+      "date": "2026-12-19",
+      "time": "21:15",
+      "venue": "away",
+      "status": "open",
+      "tour": "SHL Рубин А/Рубин Б · 14 тур"
+    }
+  ],
+  "upcomingMatches": [
+    {
+      "gameId": 173588,
+      "home": "Прорыв",
+      "away": "Сетунь",
+      "date": "2026-12-19",
+      "time": "21:15",
+      "venue": "away",
+      "status": "open",
+      "tour": "SHL Рубин А/Рубин Б · 14 тур"
+    }
+  ],
   "pastMatches": [
     {
       "gameId": 172916,
@@ -383,7 +405,63 @@ window.shlAppData = {
       "mediaUrl": "https://rutube.ru/play/embed/98e0ba8213c74fe0e138692174a23bf5"
     }
   ],
-  "allUpcomingMatches": [],
+  "allUpcomingMatches": [
+    {
+      "gameId": 173590,
+      "home": "КБ Динамо 2",
+      "away": "МКБ",
+      "homeTeamId": 19383,
+      "awayTeamId": 5518,
+      "date": "2026-12-19",
+      "time": "15:00",
+      "status": "open",
+      "tour": "SHL Рубин А/Рубин Б · 14 тур"
+    },
+    {
+      "gameId": 173586,
+      "home": "Ракета",
+      "away": "Фламмен",
+      "homeTeamId": 2566,
+      "awayTeamId": 19088,
+      "date": "2026-12-19",
+      "time": "18:45",
+      "status": "open",
+      "tour": "SHL Рубин А/Рубин Б · 14 тур"
+    },
+    {
+      "gameId": 173589,
+      "home": "СОКОЛ",
+      "away": "Скорпион",
+      "homeTeamId": 18600,
+      "awayTeamId": 2701,
+      "date": "2026-12-19",
+      "time": "21:00",
+      "status": "open",
+      "tour": "SHL Рубин А/Рубин Б · 14 тур"
+    },
+    {
+      "gameId": 173588,
+      "home": "Прорыв",
+      "away": "Сетунь",
+      "homeTeamId": 11630,
+      "awayTeamId": 2641,
+      "date": "2026-12-19",
+      "time": "21:15",
+      "status": "open",
+      "tour": "SHL Рубин А/Рубин Б · 14 тур"
+    },
+    {
+      "gameId": 173587,
+      "home": "Хоккей Эдишн 1.0",
+      "away": "Одинцовские Русичи",
+      "homeTeamId": 11252,
+      "awayTeamId": 2507,
+      "date": "2026-12-20",
+      "time": "21:45",
+      "status": "open",
+      "tour": "SHL Рубин А/Рубин Б · 14 тур"
+    }
+  ],
   "allPastMatches": [
     {
       "gameId": 172919,
@@ -1544,13 +1622,6 @@ window.shlAppData = {
       "goals": 5
     },
     {
-      "player": "Черкезов Андрей Александрович",
-      "group": "Рубин А/Рубин Б",
-      "team": "Скорпион",
-      "games": 11,
-      "goals": 5
-    },
-    {
       "player": "Авдюнин Денис Алексеевич",
       "group": "Рубин А/Рубин Б",
       "team": "Одинцовские Русичи",
@@ -1785,6 +1856,13 @@ window.shlAppData = {
       "player": "Смирнов Евгений Андреевич",
       "group": "Рубин А/Рубин Б",
       "team": "СОКОЛ",
+      "games": 11,
+      "goals": 3
+    },
+    {
+      "player": "Черкезов Андрей Александрович",
+      "group": "Рубин А/Рубин Б",
+      "team": "Скорпион",
       "games": 11,
       "goals": 3
     },
@@ -2027,6 +2105,13 @@ window.shlAppData = {
       "goals": 2
     },
     {
+      "player": "Николаев Алексей Вячеславович",
+      "group": "Рубин А/Рубин Б",
+      "team": "Скорпион",
+      "games": 8,
+      "goals": 2
+    },
+    {
       "player": "Шелудяков Алексей Владимирович",
       "group": "Рубин А/Рубин Б",
       "team": "Магистраль",
@@ -2108,6 +2193,13 @@ window.shlAppData = {
       "group": "Рубин А/Рубин Б",
       "team": "Варяг",
       "games": 5,
+      "goals": 2
+    },
+    {
+      "player": "Антидзе Алексей Сергович",
+      "group": "Рубин А/Рубин Б",
+      "team": "Скорпион",
+      "games": 4,
       "goals": 2
     },
     {
@@ -2293,14 +2385,14 @@ window.shlAppData = {
       "goals": 1
     },
     {
-      "player": "Николаев Алексей Вячеславович",
+      "player": "Руденков Иван Викторович",
       "group": "Рубин А/Рубин Б",
       "team": "Скорпион",
       "games": 8,
       "goals": 1
     },
     {
-      "player": "Руденков Иван Викторович",
+      "player": "Федорахин Егор Антонович",
       "group": "Рубин А/Рубин Б",
       "team": "Скорпион",
       "games": 8,
@@ -2405,23 +2497,9 @@ window.shlAppData = {
       "goals": 1
     },
     {
-      "player": "Антидзе Алексей Сергович",
-      "group": "Рубин А/Рубин Б",
-      "team": "Скорпион",
-      "games": 4,
-      "goals": 1
-    },
-    {
       "player": "Дружинин Кирилл Александрович",
       "group": "Рубин А/Рубин Б",
       "team": "КБ Динамо 2",
-      "games": 4,
-      "goals": 1
-    },
-    {
-      "player": "Минин Вячеслав Геннадьевич",
-      "group": "Рубин А/Рубин Б",
-      "team": "Скорпион",
       "games": 4,
       "goals": 1
     },
@@ -2797,13 +2875,6 @@ window.shlAppData = {
       "goals": 0
     },
     {
-      "player": "Федорахин Егор Антонович",
-      "group": "Рубин А/Рубин Б",
-      "team": "Скорпион",
-      "games": 8,
-      "goals": 0
-    },
-    {
       "player": "Федотов Илья Дмитриевич",
       "group": "Рубин А/Рубин Б",
       "team": "Сетунь",
@@ -3157,6 +3228,13 @@ window.shlAppData = {
       "player": "Матвеев Алексей Александрович",
       "group": "Рубин А/Рубин Б",
       "team": "Фламмен",
+      "games": 4,
+      "goals": 0
+    },
+    {
+      "player": "Минин Вячеслав Геннадьевич",
+      "group": "Рубин А/Рубин Б",
+      "team": "Скорпион",
       "games": 4,
       "goals": 0
     },
