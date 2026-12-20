@@ -11,7 +11,7 @@
     "teamUrl": "https://shlmos.ru/team/2641",
     "sourceHost": "mtgame.ru",
     "sourceSite": "shlmos.ru",
-    "updatedAt": "2026-12-20T11:27:42Z"
+    "updatedAt": "2026-12-20T16:37:31Z"
   },
   "overview": {
     "place": 3,
@@ -196,7 +196,7 @@
       "venue": "away",
       "status": "open",
       "tour": "SHL Рубин А/Рубин Б · 14 тур",
-      "homeScore": 5,
+      "homeScore": 4,
       "awayScore": 7,
       "statisticUrl": "https://shlmos.ru/game/173588/statistic",
       "mediaPageUrl": "https://shlmos.ru/game/173588/media",
@@ -422,7 +422,7 @@
       "time": "21:15",
       "status": "open",
       "tour": "SHL Рубин А/Рубин Б · 14 тур",
-      "homeScore": 5,
+      "homeScore": 4,
       "awayScore": 7
     },
     {
@@ -1539,13 +1539,6 @@
       "goals": 7
     },
     {
-      "player": "Веселов Александр Андреевич",
-      "group": "Рубин А/Рубин Б",
-      "team": "Прорыв",
-      "games": 5,
-      "goals": 7
-    },
-    {
       "player": "Радостев Евгений Владимирович",
       "group": "Рубин А/Рубин Б",
       "team": "Хоккей Эдишн 1.0",
@@ -1620,6 +1613,13 @@
       "group": "Рубин А/Рубин Б",
       "team": "Сетунь",
       "games": 7,
+      "goals": 6
+    },
+    {
+      "player": "Веселов Александр Андреевич",
+      "group": "Рубин А/Рубин Б",
+      "team": "Прорыв",
+      "games": 5,
       "goals": 6
     },
     {
