@@ -11,7 +11,7 @@ window.shlAppData = {
     "teamUrl": "https://shlmos.ru/team/2641",
     "sourceHost": "mtgame.ru",
     "sourceSite": "shlmos.ru",
-    "updatedAt": "2026-12-19T20:47:08Z"
+    "updatedAt": "2026-12-20T03:04:10Z"
   },
   "overview": {
     "place": 3,
@@ -43,14 +43,14 @@ window.shlAppData = {
     {
       "place": 2,
       "team": "Фламмен",
-      "games": 13,
-      "wins": 8,
+      "games": 14,
+      "wins": 9,
       "draws": 1,
       "losses": 4,
-      "gf": 65,
-      "ga": 48,
-      "diff": 17,
-      "points": 17,
+      "gf": 70,
+      "ga": 51,
+      "diff": 19,
+      "points": 19,
       "isOwn": false
     },
     {
@@ -69,13 +69,13 @@ window.shlAppData = {
     {
       "place": 4,
       "team": "Ракета",
-      "games": 13,
+      "games": 14,
       "wins": 8,
       "draws": 0,
-      "losses": 5,
-      "gf": 45,
-      "ga": 43,
-      "diff": 2,
+      "losses": 6,
+      "gf": 48,
+      "ga": 48,
+      "diff": 0,
       "points": 16,
       "isOwn": false
     },
@@ -194,10 +194,10 @@ window.shlAppData = {
       "date": "2026-12-19",
       "time": "21:15",
       "venue": "away",
-      "status": "in_progress",
+      "status": "open",
       "tour": "SHL Рубин А/Рубин Б · 14 тур",
-      "homeScore": 4,
-      "awayScore": 6,
+      "homeScore": 5,
+      "awayScore": 7,
       "statisticUrl": "https://shlmos.ru/game/173588/statistic",
       "mediaPageUrl": "https://shlmos.ru/game/173588/media",
       "mediaUrl": "https://rutube.ru/play/embed/6045a2c60fadc14082e00c04bfd422f3"
@@ -420,10 +420,10 @@ window.shlAppData = {
       "awayTeamId": 2641,
       "date": "2026-12-19",
       "time": "21:15",
-      "status": "in_progress",
+      "status": "open",
       "tour": "SHL Рубин А/Рубин Б · 14 тур",
-      "homeScore": 4,
-      "awayScore": 6
+      "homeScore": 5,
+      "awayScore": 7
     },
     {
       "gameId": 173589,
@@ -446,10 +446,10 @@ window.shlAppData = {
       "awayTeamId": 19088,
       "date": "2026-12-19",
       "time": "18:45",
-      "status": "in_progress",
+      "status": "closed",
       "tour": "SHL Рубин А/Рубин Б · 14 тур",
       "homeScore": 3,
-      "awayScore": 3
+      "awayScore": 5
     },
     {
       "gameId": 173590,
@@ -1539,6 +1539,13 @@ window.shlAppData = {
       "goals": 7
     },
     {
+      "player": "Веселов Александр Андреевич",
+      "group": "Рубин А/Рубин Б",
+      "team": "Прорыв",
+      "games": 5,
+      "goals": 7
+    },
+    {
       "player": "Радостев Евгений Владимирович",
       "group": "Рубин А/Рубин Б",
       "team": "Хоккей Эдишн 1.0",
@@ -1595,6 +1602,13 @@ window.shlAppData = {
       "goals": 6
     },
     {
+      "player": "Белясников Александр Витальевич",
+      "group": "Рубин А/Рубин Б",
+      "team": "Фламмен",
+      "games": 9,
+      "goals": 6
+    },
+    {
       "player": "Адриан Домнита-Лазар",
       "group": "Рубин А/Рубин Б",
       "team": "Ракета",
@@ -1606,13 +1620,6 @@ window.shlAppData = {
       "group": "Рубин А/Рубин Б",
       "team": "Сетунь",
       "games": 7,
-      "goals": 6
-    },
-    {
-      "player": "Веселов Александр Андреевич",
-      "group": "Рубин А/Рубин Б",
-      "team": "Прорыв",
-      "games": 5,
       "goals": 6
     },
     {
@@ -1658,6 +1665,13 @@ window.shlAppData = {
       "goals": 5
     },
     {
+      "player": "Кононов Ярослав Александр",
+      "group": "Рубин А/Рубин Б",
+      "team": "Сетунь",
+      "games": 12,
+      "goals": 5
+    },
+    {
       "player": "Васильев Игорь Николаевич",
       "group": "Рубин А/Рубин Б",
       "team": "Одинцовские Русичи",
@@ -1683,13 +1697,6 @@ window.shlAppData = {
       "group": "Рубин А/Рубин Б",
       "team": "Сетунь",
       "games": 10,
-      "goals": 5
-    },
-    {
-      "player": "Белясников Александр Витальевич",
-      "group": "Рубин А/Рубин Б",
-      "team": "Фламмен",
-      "games": 9,
       "goals": 5
     },
     {
@@ -1745,13 +1752,6 @@ window.shlAppData = {
       "player": "Иванов Юрий Сергеевич",
       "group": "Рубин А/Рубин Б",
       "team": "Одинцовские Русичи",
-      "games": 12,
-      "goals": 4
-    },
-    {
-      "player": "Кононов Ярослав Александр",
-      "group": "Рубин А/Рубин Б",
-      "team": "Сетунь",
       "games": 12,
       "goals": 4
     },
@@ -1864,6 +1864,13 @@ window.shlAppData = {
       "player": "Абрамов Олег Владимирович",
       "group": "Рубин А/Рубин Б",
       "team": "Хоккей Эдишн 1.0",
+      "games": 12,
+      "goals": 3
+    },
+    {
+      "player": "Мустафин Равиль Рамилевич",
+      "group": "Рубин А/Рубин Б",
+      "team": "Фламмен",
       "games": 12,
       "goals": 3
     },
@@ -2032,13 +2039,6 @@ window.shlAppData = {
       "player": "Микушин Сергей Юрьевич",
       "group": "Рубин А/Рубин Б",
       "team": "Сетунь",
-      "games": 12,
-      "goals": 2
-    },
-    {
-      "player": "Мустафин Равиль Рамилевич",
-      "group": "Рубин А/Рубин Б",
-      "team": "Фламмен",
       "games": 12,
       "goals": 2
     },
