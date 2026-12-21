@@ -11,7 +11,7 @@ window.shlAppData = {
     "teamUrl": "https://shlmos.ru/team/2641",
     "sourceHost": "mtgame.ru",
     "sourceSite": "shlmos.ru",
-    "updatedAt": "2026-12-20T20:58:32Z"
+    "updatedAt": "2026-12-21T03:27:24Z"
   },
   "overview": {
     "place": 3,
@@ -68,6 +68,19 @@ window.shlAppData = {
     },
     {
       "place": 4,
+      "team": "Одинцовские Русичи",
+      "games": 14,
+      "wins": 7,
+      "draws": 2,
+      "losses": 5,
+      "gf": 46,
+      "ga": 41,
+      "diff": 5,
+      "points": 16,
+      "isOwn": false
+    },
+    {
+      "place": 5,
       "team": "Ракета",
       "games": 14,
       "wins": 8,
@@ -77,19 +90,6 @@ window.shlAppData = {
       "ga": 48,
       "diff": 0,
       "points": 16,
-      "isOwn": false
-    },
-    {
-      "place": 5,
-      "team": "Одинцовские Русичи",
-      "games": 13,
-      "wins": 7,
-      "draws": 1,
-      "losses": 5,
-      "gf": 46,
-      "ga": 41,
-      "diff": 5,
-      "points": 15,
       "isOwn": false
     },
     {
@@ -107,6 +107,19 @@ window.shlAppData = {
     },
     {
       "place": 7,
+      "team": "Хоккей Эдишн 1.0",
+      "games": 14,
+      "wins": 6,
+      "draws": 2,
+      "losses": 6,
+      "gf": 42,
+      "ga": 42,
+      "diff": 0,
+      "points": 14,
+      "isOwn": false
+    },
+    {
+      "place": 8,
       "team": "Магистраль",
       "games": 13,
       "wins": 6,
@@ -119,7 +132,7 @@ window.shlAppData = {
       "isOwn": false
     },
     {
-      "place": 8,
+      "place": 9,
       "team": "МКБ",
       "games": 14,
       "wins": 5,
@@ -128,19 +141,6 @@ window.shlAppData = {
       "gf": 41,
       "ga": 37,
       "diff": 4,
-      "points": 13,
-      "isOwn": false
-    },
-    {
-      "place": 9,
-      "team": "Хоккей Эдишн 1.0",
-      "games": 13,
-      "wins": 6,
-      "draws": 1,
-      "losses": 6,
-      "gf": 42,
-      "ga": 42,
-      "diff": 0,
       "points": 13,
       "isOwn": false
     },
@@ -408,7 +408,7 @@ window.shlAppData = {
       "awayTeamId": 2507,
       "date": "2026-12-20",
       "time": "21:45",
-      "status": "in_progress",
+      "status": "closed",
       "tour": "SHL Рубин А/Рубин Б · 14 тур",
       "homeScore": 0,
       "awayScore": 0
