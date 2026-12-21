@@ -11,7 +11,7 @@ window.shlAppData = {
     "teamUrl": "https://shlmos.ru/team/2641",
     "sourceHost": "mtgame.ru",
     "sourceSite": "shlmos.ru",
-    "updatedAt": "2026-12-21T03:27:24Z"
+    "updatedAt": "2026-12-21T13:56:33Z"
   },
   "overview": {
     "place": 3,
@@ -70,13 +70,13 @@ window.shlAppData = {
       "place": 4,
       "team": "Одинцовские Русичи",
       "games": 14,
-      "wins": 7,
-      "draws": 2,
+      "wins": 8,
+      "draws": 1,
       "losses": 5,
-      "gf": 46,
-      "ga": 41,
-      "diff": 5,
-      "points": 16,
+      "gf": 50,
+      "ga": 42,
+      "diff": 8,
+      "points": 17,
       "isOwn": false
     },
     {
@@ -107,19 +107,6 @@ window.shlAppData = {
     },
     {
       "place": 7,
-      "team": "Хоккей Эдишн 1.0",
-      "games": 14,
-      "wins": 6,
-      "draws": 2,
-      "losses": 6,
-      "gf": 42,
-      "ga": 42,
-      "diff": 0,
-      "points": 14,
-      "isOwn": false
-    },
-    {
-      "place": 8,
       "team": "Магистраль",
       "games": 13,
       "wins": 6,
@@ -132,7 +119,7 @@ window.shlAppData = {
       "isOwn": false
     },
     {
-      "place": 9,
+      "place": 8,
       "team": "МКБ",
       "games": 14,
       "wins": 5,
@@ -141,6 +128,19 @@ window.shlAppData = {
       "gf": 41,
       "ga": 37,
       "diff": 4,
+      "points": 13,
+      "isOwn": false
+    },
+    {
+      "place": 9,
+      "team": "Хоккей Эдишн 1.0",
+      "games": 14,
+      "wins": 6,
+      "draws": 1,
+      "losses": 7,
+      "gf": 43,
+      "ga": 46,
+      "diff": -3,
       "points": 13,
       "isOwn": false
     },
@@ -410,8 +410,8 @@ window.shlAppData = {
       "time": "21:45",
       "status": "closed",
       "tour": "SHL Рубин А/Рубин Б · 14 тур",
-      "homeScore": 0,
-      "awayScore": 0
+      "homeScore": 1,
+      "awayScore": 4
     },
     {
       "gameId": 173588,
@@ -1491,6 +1491,13 @@ window.shlAppData = {
       "goals": 10
     },
     {
+      "player": "Язев Станислав Витальевич",
+      "group": "Рубин А/Рубин Б",
+      "team": "Одинцовские Русичи",
+      "games": 11,
+      "goals": 9
+    },
+    {
       "player": "Щелоков Иван Антонович",
       "group": "Рубин А/Рубин Б",
       "team": "Скорпион",
@@ -1505,17 +1512,17 @@ window.shlAppData = {
       "goals": 8
     },
     {
-      "player": "Язев Станислав Витальевич",
-      "group": "Рубин А/Рубин Б",
-      "team": "Одинцовские Русичи",
-      "games": 11,
-      "goals": 8
-    },
-    {
       "player": "Васькин Евгений Владимирович",
       "group": "Рубин А/Рубин Б",
       "team": "Хоккей Эдишн 1.0",
       "games": 12,
+      "goals": 7
+    },
+    {
+      "player": "Авдюнин Денис Алексеевич",
+      "group": "Рубин А/Рубин Б",
+      "team": "Одинцовские Русичи",
+      "games": 11,
       "goals": 7
     },
     {
@@ -1572,6 +1579,13 @@ window.shlAppData = {
       "group": "Рубин А/Рубин Б",
       "team": "Фламмен",
       "games": 11,
+      "goals": 6
+    },
+    {
+      "player": "Вагин Никита Андреевич",
+      "group": "Рубин А/Рубин Б",
+      "team": "Хоккей Эдишн 1.0",
+      "games": 10,
       "goals": 6
     },
     {
@@ -1645,6 +1659,13 @@ window.shlAppData = {
       "goals": 5
     },
     {
+      "player": "Иванов Юрий Сергеевич",
+      "group": "Рубин А/Рубин Б",
+      "team": "Одинцовские Русичи",
+      "games": 13,
+      "goals": 5
+    },
+    {
       "player": "Холодов Артём Дмитриевич",
       "group": "Рубин А/Рубин Б",
       "team": "Сетунь",
@@ -1680,24 +1701,10 @@ window.shlAppData = {
       "goals": 5
     },
     {
-      "player": "Авдюнин Денис Алексеевич",
-      "group": "Рубин А/Рубин Б",
-      "team": "Одинцовские Русичи",
-      "games": 11,
-      "goals": 5
-    },
-    {
       "player": "Горбацкий Юрий Иванович",
       "group": "Рубин А/Рубин Б",
       "team": "Магистраль",
       "games": 11,
-      "goals": 5
-    },
-    {
-      "player": "Вагин Никита Андреевич",
-      "group": "Рубин А/Рубин Б",
-      "team": "Хоккей Эдишн 1.0",
-      "games": 10,
       "goals": 5
     },
     {
@@ -1741,13 +1748,6 @@ window.shlAppData = {
       "team": "Варяг",
       "games": 3,
       "goals": 5
-    },
-    {
-      "player": "Иванов Юрий Сергеевич",
-      "group": "Рубин А/Рубин Б",
-      "team": "Одинцовские Русичи",
-      "games": 13,
-      "goals": 4
     },
     {
       "player": "Феоктистов Павел Владимирович",
