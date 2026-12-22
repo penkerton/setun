@@ -11,7 +11,7 @@ window.shlAppData = {
     "teamUrl": "https://shlmos.ru/team/2641",
     "sourceHost": "mtgame.ru",
     "sourceSite": "shlmos.ru",
-    "updatedAt": "2026-12-22T05:30:52Z"
+    "updatedAt": "2026-12-22T13:17:39Z"
   },
   "overview": {
     "place": 3,
@@ -184,8 +184,30 @@ window.shlAppData = {
       "isOwn": false
     }
   ],
-  "matches": [],
-  "upcomingMatches": [],
+  "matches": [
+    {
+      "gameId": 174069,
+      "home": "Сетунь",
+      "away": "Фламмен",
+      "date": "2026-12-26",
+      "time": "20:45",
+      "venue": "home",
+      "status": "open",
+      "tour": "SHL Рубин А/Рубин Б · 15 тур"
+    }
+  ],
+  "upcomingMatches": [
+    {
+      "gameId": 174069,
+      "home": "Сетунь",
+      "away": "Фламмен",
+      "date": "2026-12-26",
+      "time": "20:45",
+      "venue": "home",
+      "status": "open",
+      "tour": "SHL Рубин А/Рубин Б · 15 тур"
+    }
+  ],
   "pastMatches": [
     {
       "gameId": 173588,
@@ -398,7 +420,63 @@ window.shlAppData = {
       "mediaUrl": "https://rutube.ru/play/embed/98e0ba8213c74fe0e138692174a23bf5"
     }
   ],
-  "allUpcomingMatches": [],
+  "allUpcomingMatches": [
+    {
+      "gameId": 174060,
+      "home": "СОКОЛ",
+      "away": "Магистраль",
+      "homeTeamId": 18600,
+      "awayTeamId": 8294,
+      "date": "2026-12-26",
+      "time": "17:45",
+      "status": "open",
+      "tour": "SHL Рубин А/Рубин Б · 15 тур"
+    },
+    {
+      "gameId": 174069,
+      "home": "Сетунь",
+      "away": "Фламмен",
+      "homeTeamId": 2641,
+      "awayTeamId": 19088,
+      "date": "2026-12-26",
+      "time": "20:45",
+      "status": "open",
+      "tour": "SHL Рубин А/Рубин Б · 15 тур"
+    },
+    {
+      "gameId": 174062,
+      "home": "Прорыв",
+      "away": "Одинцовские Русичи",
+      "homeTeamId": 11630,
+      "awayTeamId": 2507,
+      "date": "2026-12-27",
+      "time": "15:30",
+      "status": "open",
+      "tour": "SHL Рубин А/Рубин Б · 15 тур"
+    },
+    {
+      "gameId": 174059,
+      "home": "Хоккей Эдишн 1.0",
+      "away": "Ракета",
+      "homeTeamId": 11252,
+      "awayTeamId": 2566,
+      "date": "2026-12-27",
+      "time": "17:00",
+      "status": "open",
+      "tour": "SHL Рубин А/Рубин Б · 15 тур"
+    },
+    {
+      "gameId": 174063,
+      "home": "Скорпион",
+      "away": "КБ Динамо 2",
+      "homeTeamId": 2701,
+      "awayTeamId": 19383,
+      "date": "2026-12-27",
+      "time": "17:30",
+      "status": "open",
+      "tour": "SHL Рубин А/Рубин Б · 15 тур"
+    }
+  ],
   "allPastMatches": [
     {
       "gameId": 173587,
