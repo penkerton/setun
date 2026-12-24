@@ -11,7 +11,7 @@ window.shlAppData = {
     "teamUrl": "https://shlmos.ru/team/2641",
     "sourceHost": "mtgame.ru",
     "sourceSite": "shlmos.ru",
-    "updatedAt": "2026-12-24T13:02:17Z"
+    "updatedAt": "2026-12-24T22:24:46Z"
   },
   "overview": {
     "place": 3,
@@ -3915,10 +3915,6 @@ window.shlAppData = {
     {
       "name": "Авраменко Александр Николаевич",
       "date": "1978-01-15"
-    },
-    {
-      "name": "Ночовный Максим Владимирович",
-      "date": "1984-01-27"
     },
     {
       "name": "Левичев Алексей Юрьевич",
