@@ -11,7 +11,7 @@ window.shlAppData = {
     "teamUrl": "https://shlmos.ru/team/2641",
     "sourceHost": "mtgame.ru",
     "sourceSite": "shlmos.ru",
-    "updatedAt": "2026-12-28T15:17:14Z"
+    "updatedAt": "2026-12-29T01:25:06Z"
   },
   "overview": {
     "place": 3,
@@ -29,6 +29,19 @@ window.shlAppData = {
   "standings": [
     {
       "place": 1,
+      "team": "Прорыв",
+      "games": 15,
+      "wins": 10,
+      "draws": 2,
+      "losses": 3,
+      "gf": 74,
+      "ga": 55,
+      "diff": 19,
+      "points": 22,
+      "isOwn": false
+    },
+    {
+      "place": 2,
       "team": "Фламмен",
       "games": 15,
       "wins": 10,
@@ -38,19 +51,6 @@ window.shlAppData = {
       "ga": 52,
       "diff": 24,
       "points": 21,
-      "isOwn": false
-    },
-    {
-      "place": 2,
-      "team": "Прорыв",
-      "games": 14,
-      "wins": 9,
-      "draws": 2,
-      "losses": 3,
-      "gf": 63,
-      "ga": 50,
-      "diff": 13,
-      "points": 20,
       "isOwn": false
     },
     {
@@ -69,13 +69,13 @@ window.shlAppData = {
     {
       "place": 4,
       "team": "Одинцовские Русичи",
-      "games": 14,
+      "games": 15,
       "wins": 8,
       "draws": 1,
-      "losses": 5,
-      "gf": 50,
-      "ga": 42,
-      "diff": 8,
+      "losses": 6,
+      "gf": 55,
+      "ga": 53,
+      "diff": 2,
       "points": 17,
       "isOwn": false
     },
@@ -449,7 +449,7 @@ window.shlAppData = {
       "awayTeamId": 2507,
       "date": "2026-12-27",
       "time": "15:30",
-      "status": "in_progress",
+      "status": "closed",
       "tour": "SHL Рубин А/Рубин Б · 15 тур",
       "homeScore": 11,
       "awayScore": 5
